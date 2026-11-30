@@ -98,15 +98,33 @@ Technical Highlights
 
 ### 3. CO2 Sensor Monitoring Application
 
-**Development Style:** Individual Development
+**Development Style:** Team Development
 
-ReactとTypeScriptを使用したCO2センサーのデータ監視Webアプリケーション。
+Raspberry PiとWebアプリケーションを連携させ、CO2センサーの測定データを監視・可視化するシステムです。
+Raspberry Piで取得したセンサーデータをWebアプリケーションで受信し、CO2濃度の推移や測定結果をブラウザ上で確認できる仕組みを開発しています。
 
-- センサーデータの受信・管理
-- データのグラフ・テーブル表示
-- CO2濃度に応じた警告機能
-- Pythonによるセンサーデータ取得処理との連携
-- AIを活用した開発支援
+Development Information
+-Frontend: React / TypeScript
+-Data Source: Raspberry Pi / Python
+
+My Responsibilities
+Webアプリケーション側の設計・開発を担当
+-センサーデータの受信機能の設計・実装
+-TypeScriptによるデータ構造の定義・管理
+-CO2濃度のグラフ表示
+-測定データのテーブル表示
+-CO2濃度に応じた警告機能
+-WebアプリケーションのUI構築
+
+Technical Highlights
+1.センサーデータの受信・管理
+Raspberry Piから送信されるセンサーデータをWebアプリケーションで受信し、TypeScriptによる型定義を活用してデータを管理する仕組みを構築しています。
+
+2.データの可視化
+取得したCO2濃度をグラフやテーブルで表示し、測定値の推移や履歴を直感的に確認できるUIを開発しています。
+
+3.閾値に基づく警告機能
+CO2濃度が設定した閾値を超えた場合に警告を表示し、室内環境の変化を視覚的に把握できるようにしています。
 
 ## Interests
 
